@@ -1,0 +1,1368 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    color: rgb(255, 255, 255);
+    font-family: "subtitulos-texto";
+    background-color: black;
+}
+section{
+    padding: clamp(50px,8vw,100px) 0;
+}
+/*TIPOGRAFIAS*/
+@font-face {
+    font-family: "titulo";
+    src: url("../Fuentes-xya/H1-Inter-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: "subtitulos-texto";
+    src: url("../Fuentes-xya/H2-H3-SUB-TEX-xya-Rubik-VariableFont_wght.ttf");
+}
+@font-face{
+    font-family: "eslogan";
+    src: url("../Fuentes-xya/ESLOGAN-xya-Mostwasted.ttf");
+}
+@font-face {
+    font-family: "casillas";
+    src: url("../Fuentes-xya/CASILLA-xya-Anton-Regular.ttf");
+}
+h1{
+    font-family: "titulo" , sans-serif;
+    text-align: center;
+    font-size: clamp(2.3rem,6vw,4.5rem);
+    margin-bottom: clamp(30px,4vw,60px);
+    font-weight: 900;
+}
+h2,
+h3{
+    font-family: "subtitulos-texto";
+    font-size: clamp(1rem,4vw,2.8rem);
+}
+p{
+    font-size: clamp(0.6rem, 2vw, 1.8rem);
+}
+a{
+    text-decoration: none;
+    font-size: clamp(0.9rem,1vw,1rem);
+    color: red;
+}
+a.volver{
+    display: block;
+    text-align: center;
+    margin: clamp(1rem,3vw,2rem) auto;
+}
+button{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    color: #ff0000;
+    background: none;
+    border: 1px solid #ff0000;
+    border-radius: 2px;
+    padding: clamp(5px,1vw,16px) clamp(10px,2vw,32px);
+    font-family: "subtitulos-texto";
+    font-size: clamp(.7rem,1.2vw,1rem);
+    font-weight: 400;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+button:hover{
+    background: #ff0000;
+    color: white;
+}
+.boton-biografia,
+.boton-proyectos,
+.button-contacto,
+.boton-proyectos-bio{
+    display: inline-flex;
+    width: fit-content;
+    text-decoration: none;
+    margin-top: clamp(1rem,3vw,2.5rem);
+}
+/*LINEAS-inicio*/
+.videosets-inicio,
+.proyectos-inicio,
+.contacto-inicio{
+    border-top:1px solid #1b1b1b;
+}
+
+/*HEADER-*/
+header{
+    height: clamp(90px,12vw,200px);
+    background-color: rgb(0, 0, 0);
+    padding: 0 clamp(20px,5vw,50px);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+}
+.menu a{
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 0 clamp(6px,2vw,20px);
+    transition: 0.4s;
+    font-weight: bold;
+}
+.mostrar-menu,
+.esconder-menu{
+    font-size: clamp(28px,4vw,30px);
+    cursor: pointer;
+    display: none;
+    transition: 0.4s;
+}
+.mostrar-menu{
+    order: 1;
+}
+.menu a:hover,
+.mostrar-menu:hover,
+.esconder-menu:hover{
+    color:red;
+}
+#check{
+    display: none;
+}
+
+/*BANNER*/
+#banner{
+    position: relative;
+    padding: 0 clamp(20px,5vw,50px);
+    background-image: url(../FOTOS/banner/proyect-FONDO.png);
+    min-height: 100svh;
+    background-size: cover;
+    background-position: center;
+}
+#banner::before{
+    content: "";
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    width: 100%;
+    min-height: 100svh;
+    left: 0;
+    z-index: 1;
+}
+.contenido-banner{
+    position: relative;
+    color: white;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    z-index: 2;
+}
+.contenido-banner img{
+    width: 100%;
+    max-width: clamp(260px,70vw,800px);
+    height: auto;
+    align-items: center;
+}
+.eslogan p{
+    font-weight: 400;
+    font-size: clamp(1rem,2vw,1.25rem);
+    padding: clamp(8px,2vw,10px) 0;
+    text-align: center;
+    
+}
+.eslogan p span{
+    font-family: "eslogan";
+    font-size: clamp(2rem,5vw,3.2rem);
+    color: red;
+}
+.linea{
+    width:1px;
+    height:clamp(35px,6vw,50px);
+    background-color: red;
+    margin:clamp(10px,2vw,15px) auto 0;
+}
+
+
+/*INICIO-BIOGRAFIA*/
+.biografia-1{
+    display: flex;
+    width:min(90%,1200px);
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(2rem,5vw,5rem);
+    
+}
+.biografia-1 img{
+    width: 100%;
+    max-width: clamp(180px,25vw,280px);
+    height: auto;
+    margin-right: 5%;
+    border-radius: clamp(15px,3vw,30px);
+    flex: 0 1 350px;
+}
+.biografia-info{
+    display: flex;
+    flex-direction: column;
+    flex:1;
+    align-items: flex-start;
+}
+.casilla-titulo h1{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: clamp(3rem,6vw,5rem);
+    text-align: left;
+}
+.texto-bio-inicio{
+    color: #dbdbdb;
+    font-size: clamp(1rem,1.5vw,1.25rem);
+    text-align: left;
+    margin-top: clamp(.5rem,2vw,1rem);
+}
+/*.biografia-inicio{
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+    background-color: #ff0000;
+    justify-content: center;
+}
+.texto-bio-inicio{
+    display: flex;
+    background-color: aqua;
+    align-items: center;
+    padding: 2rem;
+    gap: 3rem;
+}
+.casilla-titulo{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: 80px;
+    text-align: left;
+}
+.texto-bio-inicio p {
+    color:#d0d0d0;
+    text-align: left;
+    font-size: 25px;
+}
+.texto-bio-inicio img{
+    width: 20%;
+    height: auto;
+    margin-right: 5%;
+}
+.boton-biografia{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}*/
+
+/*INICIO-GALERIA*/
+.galeria-inicio{
+    padding-top: clamp(20px,4vw,50px);
+    padding-bottom: clamp(50px,8vw,100px);
+}
+.carousel{
+    margin: clamp(10px,4vw,50px) auto;
+    width: 90%;
+    display: flex;
+    overflow: hidden;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.grupo{
+    display: flex;
+    align-items: center;
+    gap: clamp(.5rem,2vw,1rem);
+    width: max-content;
+    animation: spin 20s infinite linear;
+}
+.foto{
+    flex: 0 0 auto;
+    width: clamp(180px,18vw,250px);
+    aspect-ratio: 3/5;
+    overflow: hidden;
+    border-radius: clamp(8px,2vw,10px);
+}
+.foto img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+@keyframes spin{
+    from{translate: 0;}
+    to{translate: -100%;}
+}
+
+/*INICIO-VIDEOSETS
+.videosets-inicio h1{
+    font-family: "titulo";
+    font-size: 70px;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.videosets{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.videosets iframe{
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 16/9;
+}
+*/
+.videos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(1rem,3vw,2rem);
+}
+.videos a{
+    flex: 1 1 450px;
+    max-width: 550px;
+}
+.videos img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: clamp(12px,3vw,20px);
+}
+
+/*INICIO-PROYECTOS*/
+.proyecto-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #222;
+    width:min(90%,1200px);
+    margin: 0 auto;
+    gap: clamp(1rem,2vw,2rem);
+}
+.proyecto-1 img{
+    width: 100%;
+    max-width: clamp(180px,25vw,250px);
+    height: auto;
+    margin: 5%;
+}
+.synaptic-info{
+    flex: 1;
+    margin: 5%;
+    display: flex;
+    flex-direction: column;
+}
+.numero-de-proyecto-1 span{
+    color: red;
+    font-size: clamp(1rem,2vw,1.25rem);
+    letter-spacing: clamp(2px,.4vw,4px);
+}
+.titulo-del-proyecto-1 h3{
+    font-size: clamp(2rem,4vw,2.5rem);
+    text-align: left;
+    line-height: 1.6;
+}
+.subtitulo-del-proyecto-1 span{
+    font-weight: bold;
+    letter-spacing: clamp(1px,.2vw,1.5px);
+    font-size: clamp(.8rem,2vw,1.6rem);
+    text-align: left;
+    color: white;
+}
+.texto-del-proyecto-1 p{
+    color: #dbdbdb;
+    font-size: clamp(.7rem,1.5vw,1.25rem);
+    text-align: left;
+    margin-top: clamp(.5rem,2vw,1rem);
+}
+
+
+/*FOOTER-inicio*/
+footer{
+    text-align: center;
+    justify-content: center;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    margin-top: clamp(20px,4vw,40px);
+    gap: clamp(20px,4vw,40px);
+}
+.socials a{
+    color: white;
+    text-decoration: none;
+    
+}
+.socials i{
+    font-size: clamp(1.5rem,3vw,2rem);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*PAGINAS--------- :)*/
+
+
+/*BIOGRAFIA-PAG*/
+.banner-bio{
+    position: relative;
+    padding: 0 clamp(20px,5vw,50px);
+    background-image: url(../FOTOS/banner/proyect-FONDO.png);
+    min-height: 100svh;
+    background-size: cover;
+    background-position: center;  
+}
+.banner-bio::before{
+    content: "";
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    width: 100%;
+    min-height: 100svh;
+    left: 0;
+    z-index: 1;
+}
+.contenido-banner-2{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: rgb(255, 255, 255);
+    min-height: 100svh;
+    justify-content:center;
+    text-align: center;
+    z-index: 2;
+    gap: clamp(.2rem, 1vw, 1rem);
+}
+.eslogan-2-bio span{
+    color:#ff003c;
+    font-size:clamp(1rem,2vw,1.6rem);
+    letter-spacing:clamp(3px,.8vw,8px);   
+}
+.casilla-titulo-bio h1{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: clamp(4rem,15vw,12rem);
+    margin: 0;
+    
+}
+.linea{
+    width:1px;
+    height:clamp(35px,6vw,50px);
+    background-color: red;
+    margin:clamp(10px,2vw,20px) auto 0;
+}
+.biografia-2{
+    display: flex;
+    width: min(90%,1200px);
+    margin: auto;
+    align-items: center;
+    gap: clamp(2rem,6vw,8rem);
+    padding:clamp(1rem,3vw,3rem);
+}
+.bio-foto{
+    flex: 1;
+    display: flex;
+}
+.bio-foto img{
+    width:100%;
+    max-width:clamp(260px,35vw,500px);
+    height:auto;
+    display: block;
+}
+.bio-texto{
+    flex: 1;
+    max-width: 700px;
+    width: 100%;
+}
+.bio-tag{
+    color: red;
+    letter-spacing:clamp(2px,.6vw,6px);
+    font-size:clamp(.9rem,1vw,1rem);
+}
+.casilla-titulo-bio-2 h2{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: clamp(3rem,6vw,5rem);
+    text-align: left;
+}
+
+.bio-texto p{
+    color: #cfcfcf;
+    overflow-wrap:break-word;
+    line-height:1.8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*PROYECTOS-PAG*/
+
+.banner-proyecto{
+    position: relative;
+    padding: 0 clamp(20px,5vw,50px);
+    background-image: url(../FOTOS/banner/proyect-FONDO.png);
+    min-height: 100svh;
+    background-size: cover;
+    background-position: center;  
+}
+.banner-proyecto::before{
+    content: "";
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    width: 100%;
+    min-height: 100svh;
+    left: 0;
+    z-index: 1;
+}
+.contenido-banner-proyecto{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    min-height: 100svh;
+    justify-content:center;
+    text-align: center;
+    z-index: 2;
+    gap: clamp(.5rem, 1vw, 1rem);
+}
+.eslogan-3-proyecto span{
+    color:#ff003c;
+    font-size:clamp(1rem,2vw,1.6rem);
+    letter-spacing:clamp(3px,.8vw,8px);   
+}
+.casilla-titulo-proyectos h1{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: clamp(4rem,15vw,12rem);
+    margin: 0;
+}
+.linea{
+    width:1px;
+    height:clamp(35px,6vw,50px);
+    background-color: red;
+    margin:clamp(10px,2vw,20px) auto 0;
+}
+.proyecto-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #222;
+    width:min(90%,1200px);
+    margin: 0 auto;
+    gap: clamp(1rem,2vw,2rem);
+}
+.proyecto-2 img{
+    width: 100%;
+    max-width: clamp(180px,25vw,250px);
+    height: auto;
+    margin: 5%;
+}
+.synaptic-info-2{
+    flex: 1;
+    margin: 5%;
+    display: flex;
+    flex-direction: column;
+}
+.numero-de-proyecto-2 span{
+    color: red;
+    font-size: clamp(1rem,2vw,1.25rem);
+    letter-spacing: clamp(2px,.4vw,4px);
+}
+.titulo-del-proyecto-2 h3{
+    font-size: clamp(2rem,4vw,2.5rem);
+    text-align: left;
+    line-height: 1.6;
+}
+.subtitulo-del-proyecto-2 span{
+    font-weight: bold;
+    letter-spacing: clamp(1px,.2vw,1.5px);
+    font-size: clamp(.8rem,2vw,1.6rem);
+    text-align: left;
+    color: white;
+}
+.texto-del-proyecto-2 p{
+    color: #dbdbdb;
+    font-size: clamp(.7rem,1.5vw,1.25rem);
+    text-align: left;
+    margin-top: clamp(.5rem,2vw,1rem);
+}
+
+
+/*PROYECTOS-SYNAPTIC-PAGINA*/
+.banner-synaptic{
+    position: relative;
+    padding: 0 clamp(20px,5vw,50px);
+    background-image: url(../FOTOS/banner/proyect-FONDO.png);
+    min-height: 100svh;
+    background-size: cover;
+    background-position: center;  
+}
+.banner-synaptic::before{
+    content: "";
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    width: 100%;
+    min-height: 100svh;
+    left: 0;
+    z-index: 1;
+}
+.contenido-banner-synaptic{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    min-height: 100svh;
+    justify-content:center;
+    text-align: center;
+    z-index: 2;
+    gap: clamp(.5rem, 1vw, 1rem);
+}
+.eslogan-synaptic span{
+    color:#ff003c;
+    font-size:clamp(1rem,2vw,1.6rem);
+    letter-spacing:clamp(3px,.8vw,8px);   
+}
+.casilla-titulo-synaptic h1{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: clamp(4rem,15vw,12rem);
+    margin: 0;
+}
+.linea{
+    width:1px;
+    height:clamp(35px,6vw,50px);
+    background-color: red;
+    margin:clamp(10px,2vw,20px) auto 0;
+}
+.synaptic{
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    padding: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    overflow: hidden;
+    background-image: url(../FOTOS/IMG_6541.png);
+    background-size: cover;
+    background-position: 35%;
+    background-repeat: no-repeat;
+}
+.synaptic::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    z-index:1;
+}
+.syn-foto{
+    flex: 1;
+}
+.syn-texto{
+    position: relative;
+    z-index: 2;
+    text-align: left;
+}
+.syn-tag{
+    color: red;
+    letter-spacing: 4px;
+}
+.casilla-titulo-syn h2{
+    font-family: "casillas";
+    font-weight: bold;
+    font-size: clamp(3rem,6vw,5rem);
+    text-align: left;
+}
+
+.syn-texto p{
+    color: #cfcfcf;
+    line-height:1.8;
+}
+/*synaptic-VIDEOSETS*/
+
+.videos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(1rem,3vw,2rem);
+}
+.videos a{
+    flex: 1 1 450px;
+    max-width: 550px;
+}
+.videos img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: clamp(12px,3vw,20px);
+}
+
+
+
+
+
+
+
+
+
+/*CONTACTO PAGINA*/
+
+.contacto-seccion{
+    display:flex;
+    min-height:100svh;
+    border-top:1px solid #222;
+}
+.contacto-isq{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+}
+.contacto-der{
+    flex: 1;
+    background-image: 
+    linear-gradient(to bottom, 
+    rgba(0, 0, 0, .6),
+    rgba(0, 0, 0, .90)), 
+    url("../FOTOS/CONTACTO-IMG/lignee-byn.png");
+    background-size: cover;
+    background-position: center;
+    border-radius:clamp(15px,2vw,25px);
+}
+.contacto-tag{
+    color:#ff003c;
+    letter-spacing:clamp(3px,.5vw,5px);
+}
+.casilla-titulo-contacto h1{
+    font-family: "casillas";
+    font-weight: bold;
+    text-align: center;
+    font-size: clamp(3.5rem,9vw,8rem);
+}
+.contacto-isq p{
+    color:#cfcfcf;
+    font-size:clamp(1rem,1.6vw,1.35rem);
+    line-height:1.8;
+    margin-bottom:clamp(2rem,4vw,3rem);
+    text-align: center;
+}
+.fila{
+    display:flex;
+    gap:clamp(10px,2vw,20px);
+}
+.contacto-msj input,
+.contacto-msj textarea{
+    width:100%;
+    background:none;
+    border:2px solid #333;
+    color:white;
+    padding:clamp(14px,2vw,20px);
+    margin-bottom:clamp(12px,2vw,20px);
+    font-family:"Rubik", sans-serif;
+    font-size:clamp(.95rem,1.3vw,1.1rem);
+}
+.contacto-msj textarea{
+    min-height: clamp(140px,18vw,180px);
+    resize:vertical;
+}
+
+
+/*PAGINA-GRACIAS*/
+.gracias-container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background-image: 
+    linear-gradient(to bottom, 
+    rgba(0, 0, 0, .5), 
+    rgba(0, 0, 0, .85)),
+    url(../FOTOS/GRAX-IMG/XYA_PRESS_Electronicjungle_04.png);
+    background-size: cover;
+    background-position: center;
+    color:white;
+    padding:clamp(2rem,6vw,4rem);
+}
+
+.gracias-tag span{
+    text-align: center;
+    color:#ff0000;
+    letter-spacing:clamp(2px,.4vw,4px);
+    font-size:clamp(.8rem,1vw,1rem);
+    margin-bottom:clamp(1rem,2vw,1.5rem);
+}
+
+.gracias-container h1{
+    font-family:"casillas";
+    font-size:clamp(3rem,8vw,6rem);
+    line-height:1;
+    margin-bottom:clamp(1rem,2vw,1.5rem);
+    text-align: center;
+}
+
+.gracias-container p{
+    color:#ccc;
+    text-align: center;
+    font-size:clamp(1rem,1.5vw,1.35rem);
+    line-height:1.8;
+    margin-bottom:clamp(2rem,4vw,3rem);
+}
+
+/*.btn-volver{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-decoration:none;
+    border:1px solid #ff0000;
+    padding:
+    clamp(.8rem,2vw,1rem)
+    clamp(1.5rem,4vw,2rem);
+    font-size:clamp(.9rem,1.2vw,1rem);
+    letter-spacing:clamp(1px,.2vw,2px);
+    transition:.3s;
+}
+.btn-volver:hover{
+    background:#ff0000;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*RESPONSIVE*/
+
+@media(max-width: 768px){
+/*INICIO-HEADER*/
+header{
+    height: clamp(80px, 12vw, 100px);
+    background-color: rgb(0, 0, 0);
+    padding: 0 clamp(16px, 5vw, 25px);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+    .mostrar-menu,
+    .esconder-menu{
+        display: block;
+    }
+    .menu{
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background-color: rgb(0, 0, 0);
+        right: -100%;
+        top: 0;
+        text-align: center;
+        padding: clamp(80px, 15vw, 100px) 0;
+        z-index: 100;
+        transition: 0.8s;
+    }
+    .menu ul{
+        display: block;
+    }
+    .menu li{
+        padding: clamp(10px,2vw,18px);;
+    }
+    .esconder-menu{
+        position: absolute;
+        top: clamp(20px,5vw,40px);
+        right: clamp(20px,5vw,40px);
+    }
+    #check:checked ~ .menu{
+        right: 0;
+}
+button{
+    border: 0.5px solid #ff0000;
+    padding: clamp(5px,1vw,16px) clamp(10px,2vw,32px);
+    font-weight: 200;
+    letter-spacing: 0.5px;
+}
+
+/*BIOGRAFIA-INICIO*/
+.biografia-1{
+    position: relative;
+    min-height: 290px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.biografia-1 img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+}
+.biografia-1::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.55);
+    z-index: 1;
+}
+.biografia-info{
+    position:relative;
+    z-index: 2;
+    text-align: center;
+    align-items: center;
+    color: white;
+}
+.casilla-titulo h1{
+    text-align: center;
+}
+.texto-bio-inicio{
+    text-align: center;
+}
+
+/*GALERIA-INICIO*/
+.galeria-inicio{
+    padding-top: 10px;
+}
+.carousel{
+    margin-top: 10px;
+}
+
+/*INICIO-PROYECTOS*/
+.proyecto-1{
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #222;
+    margin: 0 auto;
+}
+.proyecto-1 img{
+    max-width: 220px;
+    margin: 5%;
+}
+.synaptic-info{
+    align-items: center;
+    text-align: center;
+}
+.titulo-del-proyecto-1 h3,
+.subtitulo-del-proyecto-1,
+.texto-del-proyecto-1 p{
+    text-align: center;
+}
+
+
+/*FOOTER-inicio*/
+footer{
+    text-align: center;
+    justify-content: center;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    margin-top: clamp(20px,4vw,40px);
+    gap: clamp(20px,4vw,40px);
+}
+.socials a{
+    color: white;
+    text-decoration: none;
+    
+}
+.socials i{
+    font-size: clamp(1.5rem,3vw,2rem);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*PAGINAS--------- :)*/
+
+
+/*BIOGRAFIA-PAG*/
+.biografia-2{
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    overflow: hidden;
+    background-image: url(../FOTOS/BIO-IMG/XYA_PERFIL_01-fondo-2.png);
+    background-size: cover;
+    background-position: 35%;
+    background-repeat: no-repeat;
+}
+.biografia-2::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    z-index:1;
+}
+.bio-foto{
+display: none;
+}
+.bio-texto{
+    position: relative;
+    z-index: 2;
+    width: min(90%,600px);
+    text-align: left;
+}
+.bio-tag{
+    color: red;
+    letter-spacing: 4px;
+}
+.casilla-titulo-bio-2 h2{
+    text-align: left;
+}
+.bio-texto p{
+    color: #d7d5d5;
+    line-height: 1.6rem;
+}
+.proyecto-1{
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #222;
+    margin: 0 auto;
+}
+.proyecto-1 img{
+    max-width: 220px;
+    margin: 5%;
+}
+.synaptic-info{
+    align-items: center;
+    text-align: center;
+}
+.titulo-del-proyecto-1 h3,
+.subtitulo-del-proyecto-1,
+.texto-del-proyecto-1{
+    text-align: center;
+}
+
+
+
+
+/*PROYECTOS-PAG*/
+.proyecto-2{
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #222;
+    margin: 0 auto;
+}
+.proyecto-2 img{
+    max-width: 220px;
+    margin: 5%;
+}
+.synaptic-info-2{
+    align-items: center;
+    text-align: center;
+}
+.numero-de-proyecto-2 span,
+.titulo-del-proyecto-2 h3,
+.subtitulo-del-proyecto-2 span,
+.texto-del-proyecto-2 p{
+    text-align: center;
+}
+
+/*SYNAPTIC-PAG*/
+.synaptic{
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    overflow: hidden;
+    background-image: url(../FOTOS/IMG_6541.png);
+    background-size: cover;
+    background-position: 35%;
+    background-repeat: no-repeat;
+}
+.synaptic::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    z-index:1;
+}
+.syn-texto{
+    position: relative;
+    z-index: 2;
+    width: min(90%,600px);
+    text-align: left;
+}
+.syn-tag{
+    color: red;
+    letter-spacing: 4px;
+}
+.casilla-titulo-syn h2{
+    text-align: left;
+}
+.syn-texto p{
+    color: #d7d5d5;
+    line-height: 1.6rem;
+}
+
+
+/*PAGINA-CONTACTOS*/
+.contacto-seccion{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100svh;
+    padding: clamp(2rem,6vw,3rem);
+    overflow: hidden;
+}
+.contacto-seccion::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+    linear-gradient(rgba(0,0,0,.75),
+    rgba(0,0,0,.88)),
+    url("../FOTOS/CONTACTO-IMG/lignee-byn.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index:1;
+}
+.contacto-der{
+    display:none;
+}
+.contacto-isq{
+    position:relative;
+    z-index:2;
+    width:min(100%,600px);
+    padding:0;
+}
+.casilla-titulo-contacto h1{
+    text-align: center;
+}
+.contacto-isq p{
+    text-align:left;
+}
+.fila{
+    flex-direction:column;
+}
+.contacto-msj input,
+.contacto-msj textarea{
+    background:rgba(0,0,0,.25);
+    backdrop-filter:blur(8px);
+}
+
+/*PAGINA-GRACIAS*/
+.gracias-container{
+    text-align:left;
+    padding:2rem;
+}
+.gracias-container h1{
+    max-width:300px;
+}
+.gracias-container p{
+    max-width:280px;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
