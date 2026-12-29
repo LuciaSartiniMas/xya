@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>redes sociales</title>
+    <link rel="icon" type="image/png" href="../FOTOS/isotipo/isotipo.png">
+    <link rel="stylesheet" href="../style.css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../FOTOS/logo´s/logomini_xya1.png" alt="logomini_xya1"> 
+        </div>
+        
+        <input type="checkbox" id="check">
+        
+        <label for="check" class="mostrar-menu">
+            &#8801
+        </label>
+
+        <nav class="menu">
+            <ul>
+                <li> <a href="../index.html">Inicio</a></li>
+                <li> <a href="../VINCULOS/Biografia.html">Biografia</a></li>
+                <li> <a href="../VINCULOS/Proyectos.html">Proyectos</a></li>
+                <li> <a href="../VINCULOS/Contacto.html">Contacto</a></li>
+            </ul>
+
+            <label for="check" class="esconder-menu">
+                &#215
+            </label>
+        </nav>
+    </header>
+    
+    <main>
+    <section class="contacto-seccion">
+        <div class="contacto-isq">
+            <div class="contacto-tag">
+                <span>CONTACTO</span>
+            </div>
+            <div class="casilla-titulo-contacto">
+                <h1>CONTACTO</h1>
+            </div>
+            
+            
+            <p> ¿Tenés una idea o proyecto en mente?<br>
+                Estoy abierta a nuevas colaboraciones.<br>
+                Hablemos.
+            </p>
+            
+            <form class="contacto-msj"
+                action="../VINCULOS/gracias.html"
+                method="POST">
+
+               
+                
+                <div class="fila">
+                    <input type="text" name="NOMBRE"  placeholder="NOMBRE" required>
+                    <input type="email" name="EMAIL" placeholder="EMAIL" required>
+                </div>
+                
+                <input type="text" name="ASUNTO" placeholder="ASUNTO">
+                <textarea name="MENSAJE" placeholder="MENSAJE" required></textarea>
+            </form>
+            <a class="button-contacto" href="../VINCULOS/gracias.html">
+                    <button> ENVIAR MENSAJE → </button>
+                </a>
+        </div>
+        
+        <div class="contacto-der"></div>
+    </section>
+</main>
+
+
+    
+
+    
+<a href="#" class="volver">volver a contacto</a>
+</body>
+</html>
